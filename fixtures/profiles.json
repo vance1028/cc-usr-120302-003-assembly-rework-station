@@ -1,0 +1,100 @@
+{
+  "vehicles": {
+    "car-20": {
+      "plantOrder": "op-8",
+      "initial": {
+        "display": "display-a",
+        "audio": "audio-b",
+        "loom": "loom-old"
+      }
+    },
+    "car-23": {
+      "plantOrder": "op-9",
+      "initial": {
+        "display": "display-c",
+        "audio": "audio-d",
+        "loom": "loom-other"
+      }
+    }
+  },
+  "routes": {
+    "audio-trim": {
+      "needs": [
+        "audio-self"
+      ],
+      "reversible": true
+    },
+    "cockpit-seal": {
+      "needs": [
+        "display-link",
+        "bus-pair"
+      ],
+      "reversible": false
+    },
+    "ship": {
+      "needs": [
+        "display-link",
+        "audio-self",
+        "bus-pair"
+      ],
+      "reversible": false
+    }
+  },
+  "recipes": {
+    "rev7": {
+      "fixtures": [
+        "bay-a"
+      ],
+      "tests": {
+        "audio-self": [
+          "audio"
+        ],
+        "display-link": [
+          "display",
+          "loom"
+        ],
+        "bus-pair": [
+          "audio",
+          "display",
+          "loom"
+        ]
+      }
+    },
+    "rev8": {
+      "fixtures": [
+        "bay-b"
+      ],
+      "tests": {
+        "display-link": [
+          "display",
+          "loom"
+        ],
+        "bus-pair": [
+          "audio",
+          "display",
+          "loom"
+        ]
+      }
+    }
+  },
+  "fixtureWindows": [
+    {
+      "bay": "bay-b",
+      "profile": "rev8",
+      "window": [
+        79000,
+        98000
+      ],
+      "maxCars": 1
+    },
+    {
+      "bay": "bay-b",
+      "profile": "rev8",
+      "window": [
+        120000,
+        150000
+      ],
+      "maxCars": 1
+    }
+  ]
+}
