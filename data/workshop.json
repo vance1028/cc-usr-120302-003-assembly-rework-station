@@ -1,0 +1,2384 @@
+{
+  "schemaVersion": 1,
+  "clockMs": 126000,
+  "seq": {
+    "event": 47,
+    "result": 10,
+    "rv": 4,
+    "item": 6,
+    "release": 9,
+    "booking": 2,
+    "decision": 2,
+    "vehicle": 4
+  },
+  "vehicles": {
+    "car-20": {
+      "id": "car-20",
+      "plantOrder": "op-8",
+      "registeredAtMs": 0,
+      "location": {
+        "lineId": "main-line",
+        "stationId": "ship-gate",
+        "label": "交车口（不可逆）",
+        "operation": "ship",
+        "sinceMs": 126000
+      },
+      "currentGeneration": "g2",
+      "mounts": {
+        "display": {
+          "slot": "display",
+          "serial": "display-a",
+          "generation": "g1",
+          "sinceMs": 0,
+          "eventId": null
+        },
+        "audio": {
+          "slot": "audio",
+          "serial": "audio-b",
+          "generation": "g1",
+          "sinceMs": 0,
+          "eventId": null
+        },
+        "loom": {
+          "slot": "loom",
+          "serial": "loom-new",
+          "generation": "g2",
+          "sinceMs": 47000,
+          "eventId": "EVT-0004"
+        }
+      },
+      "mountHistory": [
+        {
+          "id": "MH-BASE-car-20-display",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "display",
+          "from": null,
+          "to": "display-a",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-BASE-car-20-audio",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "audio",
+          "from": null,
+          "to": "audio-b",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-BASE-car-20-loom",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "loom",
+          "from": null,
+          "to": "loom-old",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-EVT-0004",
+          "eventId": "EVT-0004",
+          "atMs": 47000,
+          "kind": "replace",
+          "slot": "loom",
+          "from": "loom-old",
+          "to": "loom-new",
+          "generation": "g2",
+          "source": "line",
+          "deliveryId": "d03",
+          "frameKey": "line/work-1#1"
+        }
+      ]
+    },
+    "car-23": {
+      "id": "car-23",
+      "plantOrder": "op-9",
+      "registeredAtMs": 0,
+      "location": {
+        "lineId": "main-line",
+        "stationId": "ship-gate",
+        "label": "交车口（不可逆）",
+        "operation": "ship",
+        "sinceMs": 89500
+      },
+      "currentGeneration": "g1",
+      "mounts": {
+        "display": {
+          "slot": "display",
+          "serial": "display-c",
+          "generation": "g1",
+          "sinceMs": 0,
+          "eventId": null
+        },
+        "audio": {
+          "slot": "audio",
+          "serial": "audio-d",
+          "generation": "g1",
+          "sinceMs": 0,
+          "eventId": null
+        },
+        "loom": {
+          "slot": "loom",
+          "serial": "loom-other",
+          "generation": "g1",
+          "sinceMs": 0,
+          "eventId": null
+        }
+      },
+      "mountHistory": [
+        {
+          "id": "MH-BASE-car-23-display",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "display",
+          "from": null,
+          "to": "display-c",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-BASE-car-23-audio",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "audio",
+          "from": null,
+          "to": "audio-d",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-BASE-car-23-loom",
+          "atMs": 0,
+          "kind": "baseline",
+          "slot": "loom",
+          "from": null,
+          "to": "loom-other",
+          "generation": "g1",
+          "source": "profiles",
+          "deliveryId": null
+        }
+      ]
+    },
+    "car-30": {
+      "id": "car-30",
+      "plantOrder": "op-10",
+      "registeredAtMs": 95000,
+      "location": {
+        "lineId": "main-line",
+        "stationId": "work-1",
+        "label": "音频修整工位（work-1）",
+        "operation": "audio-trim",
+        "sinceMs": 100500
+      },
+      "currentGeneration": "g1",
+      "mounts": {
+        "display": {
+          "slot": "display",
+          "serial": "display-e",
+          "generation": "g1",
+          "sinceMs": 95000,
+          "eventId": null
+        },
+        "audio": {
+          "slot": "audio",
+          "serial": "audio-e",
+          "generation": "g1",
+          "sinceMs": 95000,
+          "eventId": null
+        },
+        "loom": {
+          "slot": "loom",
+          "serial": "loom-z",
+          "generation": "g1",
+          "sinceMs": 95000,
+          "eventId": null
+        }
+      },
+      "mountHistory": [
+        {
+          "id": "MH-REG-car-30-display",
+          "atMs": 95000,
+          "kind": "baseline",
+          "slot": "display",
+          "from": null,
+          "to": "display-e",
+          "generation": "g1",
+          "source": "rework",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-REG-car-30-audio",
+          "atMs": 95000,
+          "kind": "baseline",
+          "slot": "audio",
+          "from": null,
+          "to": "audio-e",
+          "generation": "g1",
+          "source": "rework",
+          "deliveryId": null
+        },
+        {
+          "id": "MH-REG-car-30-loom",
+          "atMs": 95000,
+          "kind": "baseline",
+          "slot": "loom",
+          "from": null,
+          "to": "loom-z",
+          "generation": "g1",
+          "source": "rework",
+          "deliveryId": null
+        }
+      ]
+    },
+    "car-31": {
+      "id": "car-31",
+      "plantOrder": null,
+      "registeredAtMs": 101000,
+      "location": {
+        "label": "线边待返工区",
+        "sinceMs": 101000
+      },
+      "currentGeneration": "g1",
+      "mounts": {
+        "audio": {
+          "slot": "audio",
+          "serial": "audio-f",
+          "generation": "g1",
+          "sinceMs": 101000,
+          "eventId": null
+        }
+      },
+      "mountHistory": [
+        {
+          "id": "MH-REG-car-31-audio",
+          "atMs": 101000,
+          "kind": "baseline",
+          "slot": "audio",
+          "from": null,
+          "to": "audio-f",
+          "generation": "g1",
+          "source": "rework",
+          "deliveryId": null
+        }
+      ],
+      "lastPullbackAtMs": 102000
+    }
+  },
+  "events": [
+    {
+      "id": "EVT-0001",
+      "atMs": 0,
+      "type": "vehicle-bootstrapped",
+      "actor": "system",
+      "summary": "车辆 car-20（工单 op-8）初始装车 g1：display=display-a, audio=audio-b, loom=loom-old",
+      "payload": {
+        "vehicleId": "car-20",
+        "initial": {
+          "display": "display-a",
+          "audio": "audio-b",
+          "loom": "loom-old"
+        }
+      }
+    },
+    {
+      "id": "EVT-0002",
+      "atMs": 0,
+      "type": "vehicle-bootstrapped",
+      "actor": "system",
+      "summary": "车辆 car-23（工单 op-9）初始装车 g1：display=display-c, audio=audio-d, loom=loom-other",
+      "payload": {
+        "vehicleId": "car-23",
+        "initial": {
+          "display": "display-c",
+          "audio": "audio-d",
+          "loom": "loom-other"
+        }
+      }
+    },
+    {
+      "id": "EVT-0003",
+      "atMs": 0,
+      "type": "test-recorded",
+      "actor": "device:bay-a/f1",
+      "summary": "测试回执 TST-0001：car-20 audio-self recipe=rev7 result=pass 判定=当前装车通过；投递 d01",
+      "payload": {
+        "resultId": "TST-0001",
+        "frameKey": "bay-a/f1#11",
+        "verdict": "current-pass",
+        "reasons": [],
+        "closedItems": []
+      }
+    },
+    {
+      "id": "EVT-0004",
+      "atMs": 47000,
+      "type": "mount-changed",
+      "actor": "device:line/work-1",
+      "summary": "车辆 car-20 位置 loom：loom-old → loom-new（重装代次 g2）；投递 d03",
+      "payload": {
+        "vehicleId": "car-20",
+        "slot": "loom",
+        "from": "loom-old",
+        "to": "loom-new",
+        "generation": "g2",
+        "frameKey": "line/work-1#1"
+      }
+    },
+    {
+      "id": "EVT-0005",
+      "atMs": 47000,
+      "type": "reverification-opened",
+      "actor": "system",
+      "summary": "复验单 RV-0001：车辆 car-20 重开 display-link、bus-pair（范围 display/loom）",
+      "payload": {
+        "batchId": "RV-0001",
+        "itemIds": [
+          "RVI-0001",
+          "RVI-0002"
+        ],
+        "tests": [
+          "display-link",
+          "bus-pair"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0007",
+      "atMs": 60000,
+      "type": "recipe-issued",
+      "actor": "planner:desk",
+      "summary": "配方签发 rev8 → 工位 bay-b（签发只表示授权发布）；投递 d04",
+      "payload": {
+        "recipe": "rev8",
+        "bay": "bay-b"
+      }
+    },
+    {
+      "id": "EVT-0009",
+      "atMs": 71000,
+      "type": "recipe-applied",
+      "actor": "device:bay-b/f6",
+      "summary": "配方实际应用 rev8 到夹具 clamp-6（代次 G2） @ bay-b（观测判定以此任期为准）",
+      "payload": {
+        "recipe": "rev8",
+        "fixture": "clamp-6",
+        "bay": "bay-b",
+        "fixtureGeneration": "G2",
+        "warnings": []
+      }
+    },
+    {
+      "id": "EVT-0010",
+      "atMs": 71000,
+      "type": "test-recorded",
+      "actor": "device:bay-a/f1",
+      "summary": "测试回执 TST-0002：car-20 display-link recipe=rev7 result=pass 判定=对应旧装车（部件已换）；投递 d02",
+      "payload": {
+        "resultId": "TST-0002",
+        "frameKey": "bay-a/f1#12",
+        "verdict": "stale-mount",
+        "reasons": [
+          {
+            "code": "slot-mismatch",
+            "message": "覆盖位置 loom：测试快照记录 loom-old，当前装车 loom-new"
+          }
+        ],
+        "closedItems": []
+      }
+    },
+    {
+      "id": "EVT-0012",
+      "atMs": 76000,
+      "type": "line-request",
+      "actor": "line:desk",
+      "summary": "排产请求：car-20 → audio-trim，最晚 95000ms",
+      "payload": {
+        "vehicleId": "car-20",
+        "operation": "audio-trim",
+        "latestMs": 95000
+      }
+    },
+    {
+      "id": "EVT-0014",
+      "atMs": 77000,
+      "type": "line-request",
+      "actor": "line:desk",
+      "summary": "排产请求：car-23 → cockpit-seal，最晚 119000ms",
+      "payload": {
+        "vehicleId": "car-23",
+        "operation": "cockpit-seal",
+        "latestMs": 119000
+      }
+    },
+    {
+      "id": "EVT-0015",
+      "atMs": 82000,
+      "type": "capture-duplicate",
+      "actor": "ingest",
+      "summary": "复传投递 retry-d01 与原帧 bay-a/f1#11 完全相同，按帧身份去重，不重复入账",
+      "payload": {
+        "deliveryId": "retry-d01",
+        "frameKey": "bay-a/f1#11",
+        "originalDeliveryId": "d01"
+      }
+    },
+    {
+      "id": "EVT-0016",
+      "atMs": 82500,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0001：car-20 办理 audio-trim，依据 1 条现装部件通过证据（audio-self:TST-0001）",
+      "payload": {
+        "releaseId": "REL-0001",
+        "operation": "audio-trim",
+        "basis": [
+          "TST-0001"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0017",
+      "atMs": 82800,
+      "type": "reverification-opened",
+      "actor": "质量员",
+      "summary": "复验单 RV-0002：车辆 car-23 重开 display-link、bus-pair（范围 display/loom）",
+      "payload": {
+        "batchId": "RV-0002",
+        "itemIds": [
+          "RVI-0003",
+          "RVI-0004"
+        ],
+        "tests": [
+          "display-link",
+          "bus-pair"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0018",
+      "atMs": 83700,
+      "type": "test-recorded",
+      "actor": "device:bay-a/f1",
+      "summary": "测试回执 TST-0003：car-23 audio-self recipe=rev7 result=pass 判定=当前装车通过；投递 demo-c23-audio",
+      "payload": {
+        "resultId": "TST-0003",
+        "frameKey": "bay-a/f1#21",
+        "verdict": "current-pass",
+        "reasons": [],
+        "closedItems": []
+      }
+    },
+    {
+      "id": "EVT-0019",
+      "atMs": 84000,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0002：car-23 办理 audio-trim，依据 1 条现装部件通过证据（audio-self:TST-0003）",
+      "payload": {
+        "releaseId": "REL-0002",
+        "operation": "audio-trim",
+        "basis": [
+          "TST-0003"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0020",
+      "atMs": 84100,
+      "type": "schedule-decision",
+      "actor": "排产员",
+      "summary": "排产决策 DEC-0001：car-23 → book（窗口 FW-01）。依据：car-23 的不可逆工序 cockpit-seal 最晚 119000ms；FW-02 最早会话 120000 开始、134000 结束必然误期。FW-01 是唯一保期限的兼容窗口，优先 car-23。",
+      "payload": {
+        "id": "DEC-0001",
+        "vehicleId": "car-23",
+        "disposition": "book",
+        "windowId": "FW-01",
+        "bookingId": null,
+        "rationale": "car-23 的不可逆工序 cockpit-seal 最晚 119000ms；FW-02 最早会话 120000 开始、134000 结束必然误期。FW-01 是唯一保期限的兼容窗口，优先 car-23。",
+        "operator": "排产员",
+        "atMs": 84100
+      }
+    },
+    {
+      "id": "EVT-0021",
+      "atMs": 84100,
+      "type": "window-booked",
+      "actor": "排产员",
+      "summary": "预订夹具窗口 FW-01：car-23 在 [84000,98000) 于 bay-b/rev8 完成 display-link、bus-pair（BK-0001）",
+      "payload": {
+        "bookingId": "BK-0001",
+        "windowId": "FW-01",
+        "vehicleId": "car-23",
+        "startMs": 84000,
+        "endMs": 98000
+      }
+    },
+    {
+      "id": "EVT-0022",
+      "atMs": 84200,
+      "type": "schedule-decision",
+      "actor": "排产员",
+      "summary": "排产决策 DEC-0002：car-20 → wait-line-side（窗口 FW-02）。依据：car-20 的 audio-trim 已凭 audio-b 旧证据放行；loom 相关复验无更近硬期限，留线边等待 FW-02 [120000,150000)，期间不越过 cockpit-seal/ship。",
+      "payload": {
+        "id": "DEC-0002",
+        "vehicleId": "car-20",
+        "disposition": "wait-line-side",
+        "windowId": "FW-02",
+        "bookingId": null,
+        "rationale": "car-20 的 audio-trim 已凭 audio-b 旧证据放行；loom 相关复验无更近硬期限，留线边等待 FW-02 [120000,150000)，期间不越过 cockpit-seal/ship。",
+        "operator": "排产员",
+        "atMs": 84200
+      }
+    },
+    {
+      "id": "EVT-0023",
+      "atMs": 86000,
+      "type": "reverification-closed",
+      "actor": "system",
+      "summary": "复验项 RVI-0003（car-23 / display-link）被 TST-0004 关闭：证据与现装部件及要求 profile 一致",
+      "payload": {
+        "itemId": "RVI-0003",
+        "resultId": "TST-0004"
+      }
+    },
+    {
+      "id": "EVT-0024",
+      "atMs": 86000,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0004：car-23 display-link recipe=rev8 result=pass 判定=当前装车通过；关闭复验 RVI-0003；投递 demo-c23-dl",
+      "payload": {
+        "resultId": "TST-0004",
+        "frameKey": "bay-b/f6#101",
+        "verdict": "current-pass",
+        "reasons": [
+          {
+            "code": "application-tenure",
+            "message": "配方应用任期 71000ms 起覆盖观测区间"
+          }
+        ],
+        "closedItems": [
+          "RVI-0003"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0025",
+      "atMs": 87300,
+      "type": "reverification-closed",
+      "actor": "system",
+      "summary": "复验项 RVI-0004（car-23 / bus-pair）被 TST-0005 关闭：证据与现装部件及要求 profile 一致",
+      "payload": {
+        "itemId": "RVI-0004",
+        "resultId": "TST-0005"
+      }
+    },
+    {
+      "id": "EVT-0026",
+      "atMs": 87300,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0005：car-23 bus-pair recipe=rev8 result=pass 判定=当前装车通过；关闭复验 RVI-0004；投递 demo-c23-bus",
+      "payload": {
+        "resultId": "TST-0005",
+        "frameKey": "bay-b/f6#102",
+        "verdict": "current-pass",
+        "reasons": [
+          {
+            "code": "application-tenure",
+            "message": "配方应用任期 71000ms 起覆盖观测区间"
+          }
+        ],
+        "closedItems": [
+          "RVI-0004"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0027",
+      "atMs": 88000,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0003：car-23 办理 cockpit-seal，依据 2 条现装部件通过证据（display-link:TST-0004，bus-pair:TST-0005）",
+      "payload": {
+        "releaseId": "REL-0003",
+        "operation": "cockpit-seal",
+        "basis": [
+          "TST-0004",
+          "TST-0005"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0028",
+      "atMs": 89500,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0004：car-23 办理 ship，依据 3 条现装部件通过证据（display-link:TST-0004，audio-self:TST-0003，bus-pair:TST-0005）",
+      "payload": {
+        "releaseId": "REL-0004",
+        "operation": "ship",
+        "basis": [
+          "TST-0004",
+          "TST-0003",
+          "TST-0005"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0029",
+      "atMs": 90000,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0006：car-20 display-link recipe=rev8 result=pass 判定=观测时配方未应用；投递 demo-gap-trap",
+      "payload": {
+        "resultId": "TST-0006",
+        "frameKey": "bay-b/f6#201",
+        "verdict": "profile-time",
+        "reasons": [
+          {
+            "code": "recipe-not-applied",
+            "message": "观测区间 [65000, 65000) 早于配方 rev8 在夹具 clamp-6 的实际应用时刻 71000ms（签发不等于应用，缓存回执不得据此认过站）"
+          }
+        ],
+        "closedItems": []
+      }
+    },
+    {
+      "id": "EVT-0030",
+      "atMs": 91000,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0007：car-20 bus-pair recipe=rev8 result=pass 判定=旧夹具代次；投递 demo-old-fixture",
+      "payload": {
+        "resultId": "TST-0007",
+        "frameKey": "bay-b/f5old#202",
+        "verdict": "fixture-stale",
+        "reasons": [
+          {
+            "code": "fixture-retired",
+            "message": "夹具 clamp-5（G1）已于 70000ms 退役，观测区间 [90500, 91200) 使用旧夹具，不能关闭新复验"
+          }
+        ],
+        "closedItems": []
+      }
+    },
+    {
+      "id": "EVT-0031",
+      "atMs": 95000,
+      "type": "vehicle-registered",
+      "actor": "rework",
+      "summary": "扫码登记新车 car-30（工单 op-10）",
+      "payload": {
+        "vehicleId": "car-30"
+      }
+    },
+    {
+      "id": "EVT-0032",
+      "atMs": 95500,
+      "type": "reverification-opened",
+      "actor": "质量员",
+      "summary": "复验单 RV-0003：车辆 car-30 重开 audio-self（范围 audio）",
+      "payload": {
+        "batchId": "RV-0003",
+        "itemIds": [
+          "RVI-0005"
+        ],
+        "tests": [
+          "audio-self"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0033",
+      "atMs": 96000,
+      "type": "release-conditional-granted",
+      "actor": "质量/排产",
+      "summary": "准予可撤回条件流转 REL-0005：car-30 → audio-trim，所缺 audio-self 须在 200000ms 前由 rev7@bay-a/f1 补完；禁止越过 cockpit-seal、ship",
+      "payload": {
+        "releaseId": "REL-0005",
+        "conditions": [
+          {
+            "test": "audio-self",
+            "recipe": "rev7",
+            "requiredRecipe": "rev7",
+            "bay": "bay-a",
+            "fixture": "f1",
+            "fixtureGeneration": "F1",
+            "windowId": null,
+            "sessionStartMs": 96000,
+            "sessionEndMs": 102000,
+            "byMs": 102000
+          }
+        ],
+        "forbiddenOperations": [
+          "cockpit-seal",
+          "ship"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0034",
+      "atMs": 100000,
+      "type": "reverification-closed",
+      "actor": "system",
+      "summary": "复验项 RVI-0005（car-30 / audio-self）被 TST-0008 关闭：证据与现装部件及要求 profile 一致",
+      "payload": {
+        "itemId": "RVI-0005",
+        "resultId": "TST-0008"
+      }
+    },
+    {
+      "id": "EVT-0035",
+      "atMs": 100000,
+      "type": "test-recorded",
+      "actor": "device:bay-a/f1",
+      "summary": "测试回执 TST-0008：car-30 audio-self recipe=rev7 result=pass 判定=当前装车通过；关闭复验 RVI-0005；投递 demo-c30-audio",
+      "payload": {
+        "resultId": "TST-0008",
+        "frameKey": "bay-a/f1#31",
+        "verdict": "current-pass",
+        "reasons": [],
+        "closedItems": [
+          "RVI-0005"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0036",
+      "atMs": 100500,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0006：car-30 办理 audio-trim，依据 1 条现装部件通过证据（audio-self:TST-0008）",
+      "payload": {
+        "releaseId": "REL-0006",
+        "operation": "audio-trim",
+        "basis": [
+          "TST-0008"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0037",
+      "atMs": 101000,
+      "type": "vehicle-registered",
+      "actor": "rework",
+      "summary": "扫码登记新车 car-31",
+      "payload": {
+        "vehicleId": "car-31"
+      }
+    },
+    {
+      "id": "EVT-0038",
+      "atMs": 101100,
+      "type": "reverification-opened",
+      "actor": "quality",
+      "summary": "复验单 RV-0004：车辆 car-31 重开 audio-self（范围 audio）",
+      "payload": {
+        "batchId": "RV-0004",
+        "itemIds": [
+          "RVI-0006"
+        ],
+        "tests": [
+          "audio-self"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0039",
+      "atMs": 101500,
+      "type": "release-conditional-granted",
+      "actor": "quality/planner",
+      "summary": "准予可撤回条件流转 REL-0007：car-31 → audio-trim，所缺 audio-self 须在 200000ms 前由 rev7@bay-a/f1 补完；禁止越过 cockpit-seal、ship",
+      "payload": {
+        "releaseId": "REL-0007",
+        "conditions": [
+          {
+            "test": "audio-self",
+            "recipe": "rev7",
+            "requiredRecipe": "rev7",
+            "bay": "bay-a",
+            "fixture": "f1",
+            "fixtureGeneration": "F1",
+            "windowId": null,
+            "sessionStartMs": 101500,
+            "sessionEndMs": 107500,
+            "byMs": 107500
+          }
+        ],
+        "forbiddenOperations": [
+          "cockpit-seal",
+          "ship"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0040",
+      "atMs": 102000,
+      "type": "release-revoked",
+      "actor": "排产员",
+      "summary": "撤回条件流转 REL-0007（car-31 / audio-trim）：排产调整：car-31 转 A 工位即时补测，撤销条件流转；车辆退回 线边待返工区",
+      "payload": {
+        "releaseId": "REL-0007",
+        "reason": "排产调整：car-31 转 A 工位即时补测，撤销条件流转"
+      }
+    },
+    {
+      "id": "EVT-0041",
+      "atMs": 118000,
+      "type": "window-booked",
+      "actor": "排产员",
+      "summary": "预订夹具窗口 FW-02：car-20 在 [121000,135000) 于 bay-b/rev8 完成 display-link、bus-pair（BK-0002）",
+      "payload": {
+        "bookingId": "BK-0002",
+        "windowId": "FW-02",
+        "vehicleId": "car-20",
+        "startMs": 121000,
+        "endMs": 135000
+      }
+    },
+    {
+      "id": "EVT-0042",
+      "atMs": 123000,
+      "type": "reverification-closed",
+      "actor": "system",
+      "summary": "复验项 RVI-0001（car-20 / display-link）被 TST-0009 关闭：证据与现装部件及要求 profile 一致",
+      "payload": {
+        "itemId": "RVI-0001",
+        "resultId": "TST-0009"
+      }
+    },
+    {
+      "id": "EVT-0043",
+      "atMs": 123000,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0009：car-20 display-link recipe=rev8 result=pass 判定=当前装车通过；关闭复验 RVI-0001；投递 demo-c20-dl",
+      "payload": {
+        "resultId": "TST-0009",
+        "frameKey": "bay-b/f6#203",
+        "verdict": "current-pass",
+        "reasons": [
+          {
+            "code": "application-tenure",
+            "message": "配方应用任期 71000ms 起覆盖观测区间"
+          }
+        ],
+        "closedItems": [
+          "RVI-0001"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0044",
+      "atMs": 124700,
+      "type": "reverification-closed",
+      "actor": "system",
+      "summary": "复验项 RVI-0002（car-20 / bus-pair）被 TST-0010 关闭：证据与现装部件及要求 profile 一致",
+      "payload": {
+        "itemId": "RVI-0002",
+        "resultId": "TST-0010"
+      }
+    },
+    {
+      "id": "EVT-0045",
+      "atMs": 124700,
+      "type": "test-recorded",
+      "actor": "device:bay-b",
+      "summary": "测试回执 TST-0010：car-20 bus-pair recipe=rev8 result=pass 判定=当前装车通过；关闭复验 RVI-0002；投递 demo-c20-bus",
+      "payload": {
+        "resultId": "TST-0010",
+        "frameKey": "bay-b/f6#204",
+        "verdict": "current-pass",
+        "reasons": [
+          {
+            "code": "application-tenure",
+            "message": "配方应用任期 71000ms 起覆盖观测区间"
+          }
+        ],
+        "closedItems": [
+          "RVI-0002"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0046",
+      "atMs": 125000,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0008：car-20 办理 cockpit-seal，依据 2 条现装部件通过证据（display-link:TST-0009，bus-pair:TST-0010）",
+      "payload": {
+        "releaseId": "REL-0008",
+        "operation": "cockpit-seal",
+        "basis": [
+          "TST-0009",
+          "TST-0010"
+        ]
+      }
+    },
+    {
+      "id": "EVT-0047",
+      "atMs": 126000,
+      "type": "release-granted",
+      "actor": "质量员",
+      "summary": "正常放行 REL-0009：car-20 办理 ship，依据 3 条现装部件通过证据（display-link:TST-0009，audio-self:TST-0001，bus-pair:TST-0010）",
+      "payload": {
+        "releaseId": "REL-0009",
+        "operation": "ship",
+        "basis": [
+          "TST-0009",
+          "TST-0001",
+          "TST-0010"
+        ]
+      }
+    }
+  ],
+  "deliveries": {
+    "bay-a/f1#11": {
+      "frameKey": "bay-a/f1#11",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 11,
+      "kind": "test-finished",
+      "firstDeliveryId": "d01",
+      "firstReceivedAtMs": 31000,
+      "deliveryIds": [
+        "d01",
+        "retry-d01"
+      ],
+      "frame": {
+        "source": "bay-a",
+        "boot": "f1",
+        "seq": 11,
+        "kind": "test-finished",
+        "observedAtMs": 30000,
+        "payload": {
+          "vehicle": "car-20",
+          "test": "audio-self",
+          "parts": {
+            "audio": "audio-b"
+          },
+          "mountGeneration": "g1",
+          "recipe": "rev7",
+          "result": "pass"
+        }
+      }
+    },
+    "line/work-1#1": {
+      "frameKey": "line/work-1#1",
+      "source": "line",
+      "boot": "work-1",
+      "seq": 1,
+      "kind": "mount-changed",
+      "firstDeliveryId": "d03",
+      "firstReceivedAtMs": 47000,
+      "deliveryIds": [
+        "d03"
+      ],
+      "frame": {
+        "source": "line",
+        "boot": "work-1",
+        "seq": 1,
+        "kind": "mount-changed",
+        "observedAtMs": 47000,
+        "payload": {
+          "vehicle": "car-20",
+          "slot": "loom",
+          "from": "loom-old",
+          "to": "loom-new",
+          "mountGeneration": "g2"
+        }
+      }
+    },
+    "planner/desk#1": {
+      "frameKey": "planner/desk#1",
+      "source": "planner",
+      "boot": "desk",
+      "seq": 1,
+      "kind": "recipe-issued",
+      "firstDeliveryId": "d04",
+      "firstReceivedAtMs": 61500,
+      "deliveryIds": [
+        "d04"
+      ],
+      "frame": {
+        "source": "planner",
+        "boot": "desk",
+        "seq": 1,
+        "kind": "recipe-issued",
+        "observedAtMs": 60000,
+        "payload": {
+          "bay": "bay-b",
+          "recipe": "rev8"
+        }
+      }
+    },
+    "bay-b/f6#1": {
+      "frameKey": "bay-b/f6#1",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 1,
+      "kind": "recipe-applied",
+      "firstDeliveryId": "d05",
+      "firstReceivedAtMs": 72000,
+      "deliveryIds": [
+        "d05"
+      ],
+      "frame": {
+        "source": "bay-b",
+        "boot": "f6",
+        "seq": 1,
+        "kind": "recipe-applied",
+        "observedAtMs": 71000,
+        "payload": {
+          "recipe": "rev8",
+          "fixture": "clamp-6"
+        }
+      }
+    },
+    "bay-a/f1#12": {
+      "frameKey": "bay-a/f1#12",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 12,
+      "kind": "test-finished",
+      "firstDeliveryId": "d02",
+      "firstReceivedAtMs": 74500,
+      "deliveryIds": [
+        "d02"
+      ],
+      "frame": {
+        "source": "bay-a",
+        "boot": "f1",
+        "seq": 12,
+        "kind": "test-finished",
+        "observedAtMs": 44000,
+        "payload": {
+          "vehicle": "car-20",
+          "test": "display-link",
+          "parts": {
+            "display": "display-a",
+            "loom": "loom-old"
+          },
+          "mountGeneration": "g1",
+          "recipe": "rev7",
+          "result": "pass"
+        }
+      }
+    },
+    "planner/desk#2": {
+      "frameKey": "planner/desk#2",
+      "source": "planner",
+      "boot": "desk",
+      "seq": 2,
+      "kind": "line-request",
+      "firstDeliveryId": "d06",
+      "firstReceivedAtMs": 76000,
+      "deliveryIds": [
+        "d06"
+      ],
+      "frame": {
+        "source": "planner",
+        "boot": "desk",
+        "seq": 2,
+        "kind": "line-request",
+        "observedAtMs": 76000,
+        "payload": {
+          "vehicle": "car-20",
+          "operation": "audio-trim",
+          "latestMs": 95000
+        }
+      }
+    },
+    "planner/desk#3": {
+      "frameKey": "planner/desk#3",
+      "source": "planner",
+      "boot": "desk",
+      "seq": 3,
+      "kind": "line-request",
+      "firstDeliveryId": "d07",
+      "firstReceivedAtMs": 77000,
+      "deliveryIds": [
+        "d07"
+      ],
+      "frame": {
+        "source": "planner",
+        "boot": "desk",
+        "seq": 3,
+        "kind": "line-request",
+        "observedAtMs": 77000,
+        "payload": {
+          "vehicle": "car-23",
+          "operation": "cockpit-seal",
+          "latestMs": 119000
+        }
+      }
+    }
+  },
+  "lineRequests": [
+    {
+      "id": "EVT-0011",
+      "vehicleId": "car-20",
+      "operation": "audio-trim",
+      "latestMs": 95000,
+      "atMs": 76000,
+      "source": "planner",
+      "boot": "desk",
+      "deliveryId": "d06",
+      "frameKey": "planner/desk#2"
+    },
+    {
+      "id": "EVT-0013",
+      "vehicleId": "car-23",
+      "operation": "cockpit-seal",
+      "latestMs": 119000,
+      "atMs": 77000,
+      "source": "planner",
+      "boot": "desk",
+      "deliveryId": "d07",
+      "frameKey": "planner/desk#3"
+    }
+  ],
+  "recipeLedger": [
+    {
+      "id": "EVT-0006",
+      "kind": "issued",
+      "atMs": 60000,
+      "bay": "bay-b",
+      "recipe": "rev8",
+      "source": "planner",
+      "boot": "desk",
+      "deliveryId": "d04",
+      "frameKey": "planner/desk#1",
+      "actor": "planner:desk"
+    },
+    {
+      "id": "EVT-0008",
+      "kind": "applied",
+      "atMs": 71000,
+      "bay": "bay-b",
+      "recipe": "rev8",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "deliveryId": "d05",
+      "frameKey": "bay-b/f6#1",
+      "actor": "device:bay-b/f6",
+      "warnings": []
+    }
+  ],
+  "results": [
+    {
+      "id": "TST-0001",
+      "vehicleId": "car-20",
+      "test": "audio-self",
+      "recipe": "rev7",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-b"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-a",
+      "fixture": "f1",
+      "fixtureGeneration": "F1",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 11,
+      "frameKey": "bay-a/f1#11",
+      "deliveryId": "d01",
+      "observedAtMs": 30000,
+      "observationRange": null,
+      "interval": {
+        "startMs": 30000,
+        "endMs": 30000
+      },
+      "receivedAtMs": 31000,
+      "recordedAtMs": 0,
+      "actor": "device:bay-a/f1"
+    },
+    {
+      "id": "TST-0002",
+      "vehicleId": "car-20",
+      "test": "display-link",
+      "recipe": "rev7",
+      "result": "pass",
+      "parts": {
+        "display": "display-a",
+        "loom": "loom-old"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-a",
+      "fixture": "f1",
+      "fixtureGeneration": "F1",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 12,
+      "frameKey": "bay-a/f1#12",
+      "deliveryId": "d02",
+      "observedAtMs": 44000,
+      "observationRange": null,
+      "interval": {
+        "startMs": 44000,
+        "endMs": 44000
+      },
+      "receivedAtMs": 74500,
+      "recordedAtMs": 71000,
+      "actor": "device:bay-a/f1"
+    },
+    {
+      "id": "TST-0003",
+      "vehicleId": "car-23",
+      "test": "audio-self",
+      "recipe": "rev7",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-d"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-a",
+      "fixture": "f1",
+      "fixtureGeneration": "F1",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 21,
+      "frameKey": "bay-a/f1#21",
+      "deliveryId": "demo-c23-audio",
+      "observedAtMs": 83000,
+      "observationRange": [
+        83000,
+        83600
+      ],
+      "interval": {
+        "startMs": 83000,
+        "endMs": 83600
+      },
+      "receivedAtMs": 83700,
+      "recordedAtMs": 83700,
+      "actor": "device:bay-a/f1"
+    },
+    {
+      "id": "TST-0004",
+      "vehicleId": "car-23",
+      "test": "display-link",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "display": "display-c",
+        "loom": "loom-other"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-b",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 101,
+      "frameKey": "bay-b/f6#101",
+      "deliveryId": "demo-c23-dl",
+      "observedAtMs": 85000,
+      "observationRange": [
+        85000,
+        85800
+      ],
+      "interval": {
+        "startMs": 85000,
+        "endMs": 85800
+      },
+      "receivedAtMs": 86000,
+      "recordedAtMs": 86000,
+      "actor": "device:bay-b"
+    },
+    {
+      "id": "TST-0005",
+      "vehicleId": "car-23",
+      "test": "bus-pair",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-d",
+        "display": "display-c",
+        "loom": "loom-other"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-b",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 102,
+      "frameKey": "bay-b/f6#102",
+      "deliveryId": "demo-c23-bus",
+      "observedAtMs": 86000,
+      "observationRange": [
+        86000,
+        87200
+      ],
+      "interval": {
+        "startMs": 86000,
+        "endMs": 87200
+      },
+      "receivedAtMs": 87300,
+      "recordedAtMs": 87300,
+      "actor": "device:bay-b"
+    },
+    {
+      "id": "TST-0006",
+      "vehicleId": "car-20",
+      "test": "display-link",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "display": "display-a",
+        "loom": "loom-new"
+      },
+      "mountGeneration": "g2",
+      "bay": "bay-b",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 201,
+      "frameKey": "bay-b/f6#201",
+      "deliveryId": "demo-gap-trap",
+      "observedAtMs": 65000,
+      "observationRange": null,
+      "interval": {
+        "startMs": 65000,
+        "endMs": 65000
+      },
+      "receivedAtMs": 90000,
+      "recordedAtMs": 90000,
+      "actor": "device:bay-b"
+    },
+    {
+      "id": "TST-0007",
+      "vehicleId": "car-20",
+      "test": "bus-pair",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-b",
+        "display": "display-a",
+        "loom": "loom-new"
+      },
+      "mountGeneration": "g2",
+      "bay": "bay-b",
+      "fixture": "clamp-5",
+      "fixtureGeneration": "G1",
+      "source": "bay-b",
+      "boot": "f5old",
+      "seq": 202,
+      "frameKey": "bay-b/f5old#202",
+      "deliveryId": "demo-old-fixture",
+      "observedAtMs": 90500,
+      "observationRange": [
+        90500,
+        91200
+      ],
+      "interval": {
+        "startMs": 90500,
+        "endMs": 91200
+      },
+      "receivedAtMs": 91000,
+      "recordedAtMs": 91000,
+      "actor": "device:bay-b"
+    },
+    {
+      "id": "TST-0008",
+      "vehicleId": "car-30",
+      "test": "audio-self",
+      "recipe": "rev7",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-e"
+      },
+      "mountGeneration": "g1",
+      "bay": "bay-a",
+      "fixture": "f1",
+      "fixtureGeneration": "F1",
+      "source": "bay-a",
+      "boot": "f1",
+      "seq": 31,
+      "frameKey": "bay-a/f1#31",
+      "deliveryId": "demo-c30-audio",
+      "observedAtMs": 99000,
+      "observationRange": [
+        99000,
+        99600
+      ],
+      "interval": {
+        "startMs": 99000,
+        "endMs": 99600
+      },
+      "receivedAtMs": 100000,
+      "recordedAtMs": 100000,
+      "actor": "device:bay-a/f1"
+    },
+    {
+      "id": "TST-0009",
+      "vehicleId": "car-20",
+      "test": "display-link",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "display": "display-a",
+        "loom": "loom-new"
+      },
+      "mountGeneration": "g2",
+      "bay": "bay-b",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 203,
+      "frameKey": "bay-b/f6#203",
+      "deliveryId": "demo-c20-dl",
+      "observedAtMs": 122000,
+      "observationRange": [
+        122000,
+        122900
+      ],
+      "interval": {
+        "startMs": 122000,
+        "endMs": 122900
+      },
+      "receivedAtMs": 123000,
+      "recordedAtMs": 123000,
+      "actor": "device:bay-b"
+    },
+    {
+      "id": "TST-0010",
+      "vehicleId": "car-20",
+      "test": "bus-pair",
+      "recipe": "rev8",
+      "result": "pass",
+      "parts": {
+        "audio": "audio-b",
+        "display": "display-a",
+        "loom": "loom-new"
+      },
+      "mountGeneration": "g2",
+      "bay": "bay-b",
+      "fixture": "clamp-6",
+      "fixtureGeneration": "G2",
+      "source": "bay-b",
+      "boot": "f6",
+      "seq": 204,
+      "frameKey": "bay-b/f6#204",
+      "deliveryId": "demo-c20-bus",
+      "observedAtMs": 123200,
+      "observationRange": [
+        123200,
+        124600
+      ],
+      "interval": {
+        "startMs": 123200,
+        "endMs": 124600
+      },
+      "receivedAtMs": 124700,
+      "recordedAtMs": 124700,
+      "actor": "device:bay-b"
+    }
+  ],
+  "reverifications": [
+    {
+      "id": "RV-0001",
+      "vehicleId": "car-20",
+      "openedAtMs": 47000,
+      "source": "system:mount-change",
+      "reason": "更换共用线束后按 rev8 公开验收范围复验：位置 loom 由 loom-old 换为 loom-new（g2）。共用线束是 display-link 与 bus-pair 的覆盖位置；更换后旧 rev7 线束相关结果失效，须在 bay-b/clamp-6(G2) 按 rev8 重开复验。audio-self 仅覆盖 audio 位置，音频件未换时旧证据仍可证明当前装车。",
+      "triggerEventId": "EVT-0004",
+      "items": [
+        {
+          "id": "RVI-0001",
+          "batchId": "RV-0001",
+          "vehicleId": "car-20",
+          "test": "display-link",
+          "scopeSlots": [
+            "display",
+            "loom"
+          ],
+          "changedSlots": [
+            "loom"
+          ],
+          "status": "closed",
+          "requiredRecipe": "rev8",
+          "requiredBay": "bay-b",
+          "requiredFixture": "clamp-6",
+          "requiredFixtureGeneration": "G2",
+          "openedAtMs": 47000,
+          "closedAtMs": 123000,
+          "closedByResultId": "TST-0009",
+          "closeNote": "由 TST-0009（rev8/clamp-6，观测 122000–122900ms，身份 {\"display\":\"display-a\",\"loom\":\"loom-new\"}）的当前通过证据关闭",
+          "lastMatchAttempt": {
+            "resultId": "TST-0006",
+            "atMs": 90000,
+            "verdict": "profile-time",
+            "reasons": [
+              "recipe-not-applied"
+            ],
+            "note": "证据不能证明当前装车（旧身份/旧夹具/配方任期等），复验保持打开"
+          }
+        },
+        {
+          "id": "RVI-0002",
+          "batchId": "RV-0001",
+          "vehicleId": "car-20",
+          "test": "bus-pair",
+          "scopeSlots": [
+            "audio",
+            "display",
+            "loom"
+          ],
+          "changedSlots": [
+            "loom"
+          ],
+          "status": "closed",
+          "requiredRecipe": "rev8",
+          "requiredBay": "bay-b",
+          "requiredFixture": "clamp-6",
+          "requiredFixtureGeneration": "G2",
+          "openedAtMs": 47000,
+          "closedAtMs": 124700,
+          "closedByResultId": "TST-0010",
+          "closeNote": "由 TST-0010（rev8/clamp-6，观测 123200–124600ms，身份 {\"audio\":\"audio-b\",\"display\":\"display-a\",\"loom\":\"loom-new\"}）的当前通过证据关闭",
+          "lastMatchAttempt": {
+            "resultId": "TST-0007",
+            "atMs": 91000,
+            "verdict": "fixture-stale",
+            "reasons": [
+              "fixture-retired"
+            ],
+            "note": "证据不能证明当前装车（旧身份/旧夹具/配方任期等），复验保持打开"
+          }
+        }
+      ]
+    },
+    {
+      "id": "RV-0002",
+      "vehicleId": "car-23",
+      "openedAtMs": 82800,
+      "source": "quality",
+      "reason": "car-23 申请 cockpit-seal（不可逆），按 rev8 公开范围首次验收 display-link/bus-pair",
+      "triggerEventId": null,
+      "items": [
+        {
+          "id": "RVI-0003",
+          "batchId": "RV-0002",
+          "vehicleId": "car-23",
+          "test": "display-link",
+          "scopeSlots": [
+            "display",
+            "loom"
+          ],
+          "changedSlots": [],
+          "status": "closed",
+          "requiredRecipe": "rev8",
+          "requiredBay": "bay-b",
+          "requiredFixture": "clamp-6",
+          "requiredFixtureGeneration": "G2",
+          "openedAtMs": 82800,
+          "closedAtMs": 86000,
+          "closedByResultId": "TST-0004",
+          "closeNote": "由 TST-0004（rev8/clamp-6，观测 85000–85800ms，身份 {\"display\":\"display-c\",\"loom\":\"loom-other\"}）的当前通过证据关闭",
+          "lastMatchAttempt": null
+        },
+        {
+          "id": "RVI-0004",
+          "batchId": "RV-0002",
+          "vehicleId": "car-23",
+          "test": "bus-pair",
+          "scopeSlots": [
+            "audio",
+            "display",
+            "loom"
+          ],
+          "changedSlots": [],
+          "status": "closed",
+          "requiredRecipe": "rev8",
+          "requiredBay": "bay-b",
+          "requiredFixture": "clamp-6",
+          "requiredFixtureGeneration": "G2",
+          "openedAtMs": 82800,
+          "closedAtMs": 87300,
+          "closedByResultId": "TST-0005",
+          "closeNote": "由 TST-0005（rev8/clamp-6，观测 86000–87200ms，身份 {\"audio\":\"audio-d\",\"display\":\"display-c\",\"loom\":\"loom-other\"}）的当前通过证据关闭",
+          "lastMatchAttempt": null
+        }
+      ]
+    },
+    {
+      "id": "RV-0003",
+      "vehicleId": "car-30",
+      "openedAtMs": 95500,
+      "source": "quality",
+      "reason": "返工员接班领到 car-30：audio-e 需在 A 工位 f1 按 rev7 复验后才能办理 audio-trim",
+      "triggerEventId": null,
+      "items": [
+        {
+          "id": "RVI-0005",
+          "batchId": "RV-0003",
+          "vehicleId": "car-30",
+          "test": "audio-self",
+          "scopeSlots": [
+            "audio"
+          ],
+          "changedSlots": [],
+          "status": "closed",
+          "requiredRecipe": "rev7",
+          "requiredBay": "bay-a",
+          "requiredFixture": null,
+          "requiredFixtureGeneration": null,
+          "openedAtMs": 95500,
+          "closedAtMs": 100000,
+          "closedByResultId": "TST-0008",
+          "closeNote": "由 TST-0008（rev7/f1，观测 99000–99600ms，身份 {\"audio\":\"audio-e\"}）的当前通过证据关闭",
+          "lastMatchAttempt": null
+        }
+      ]
+    },
+    {
+      "id": "RV-0004",
+      "vehicleId": "car-31",
+      "openedAtMs": 101100,
+      "source": "quality",
+      "reason": "质量员为车辆 car-31 发起复验：audio-self",
+      "triggerEventId": null,
+      "items": [
+        {
+          "id": "RVI-0006",
+          "batchId": "RV-0004",
+          "vehicleId": "car-31",
+          "test": "audio-self",
+          "scopeSlots": [
+            "audio"
+          ],
+          "changedSlots": [],
+          "status": "open",
+          "requiredRecipe": "rev7",
+          "requiredBay": "bay-a",
+          "requiredFixture": null,
+          "requiredFixtureGeneration": null,
+          "openedAtMs": 101100,
+          "closedAtMs": null,
+          "closedByResultId": null,
+          "closeNote": null,
+          "lastMatchAttempt": null
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "id": "REL-0001",
+      "vehicleId": "car-20",
+      "operation": "audio-trim",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 82500,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0001",
+          "deliveryId": "d01",
+          "frameKey": "bay-a/f1#11",
+          "test": "audio-self",
+          "recipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 30000,
+            "endMs": 30000
+          },
+          "observedAtMs": 30000,
+          "receivedAtMs": 31000,
+          "parts": {
+            "audio": "audio-b"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": []
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "label": "总装线外返工区线边",
+        "sinceMs": 47000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "work-1"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0002",
+      "vehicleId": "car-23",
+      "operation": "audio-trim",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 84000,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0003",
+          "deliveryId": "demo-c23-audio",
+          "frameKey": "bay-a/f1#21",
+          "test": "audio-self",
+          "recipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 83000,
+            "endMs": 83600
+          },
+          "observedAtMs": 83000,
+          "receivedAtMs": 83700,
+          "parts": {
+            "audio": "audio-d"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": []
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "label": "总装线外返工区线边",
+        "sinceMs": 0
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "work-1"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0003",
+      "vehicleId": "car-23",
+      "operation": "cockpit-seal",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 88000,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0004",
+          "deliveryId": "demo-c23-dl",
+          "frameKey": "bay-b/f6#101",
+          "test": "display-link",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 85000,
+            "endMs": 85800
+          },
+          "observedAtMs": 85000,
+          "receivedAtMs": 86000,
+          "parts": {
+            "display": "display-c",
+            "loom": "loom-other"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        },
+        {
+          "resultId": "TST-0005",
+          "deliveryId": "demo-c23-bus",
+          "frameKey": "bay-b/f6#102",
+          "test": "bus-pair",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 86000,
+            "endMs": 87200
+          },
+          "observedAtMs": 86000,
+          "receivedAtMs": 87300,
+          "parts": {
+            "audio": "audio-d",
+            "display": "display-c",
+            "loom": "loom-other"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "lineId": "main-line",
+        "stationId": "work-1",
+        "label": "音频修整工位（work-1）",
+        "operation": "audio-trim",
+        "sinceMs": 84000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "seal-station"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0004",
+      "vehicleId": "car-23",
+      "operation": "ship",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 89500,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0004",
+          "deliveryId": "demo-c23-dl",
+          "frameKey": "bay-b/f6#101",
+          "test": "display-link",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 85000,
+            "endMs": 85800
+          },
+          "observedAtMs": 85000,
+          "receivedAtMs": 86000,
+          "parts": {
+            "display": "display-c",
+            "loom": "loom-other"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        },
+        {
+          "resultId": "TST-0003",
+          "deliveryId": "demo-c23-audio",
+          "frameKey": "bay-a/f1#21",
+          "test": "audio-self",
+          "recipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 83000,
+            "endMs": 83600
+          },
+          "observedAtMs": 83000,
+          "receivedAtMs": 83700,
+          "parts": {
+            "audio": "audio-d"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": []
+        },
+        {
+          "resultId": "TST-0005",
+          "deliveryId": "demo-c23-bus",
+          "frameKey": "bay-b/f6#102",
+          "test": "bus-pair",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 86000,
+            "endMs": 87200
+          },
+          "observedAtMs": 86000,
+          "receivedAtMs": 87300,
+          "parts": {
+            "audio": "audio-d",
+            "display": "display-c",
+            "loom": "loom-other"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "lineId": "main-line",
+        "stationId": "seal-station",
+        "label": "座舱密封工位（不可逆）",
+        "operation": "cockpit-seal",
+        "sinceMs": 88000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "ship-gate"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0005",
+      "vehicleId": "car-30",
+      "operation": "audio-trim",
+      "kind": "conditional",
+      "status": "active",
+      "grantedAtMs": 96000,
+      "operator": "质量/排产",
+      "basis": [],
+      "conditions": [
+        {
+          "test": "audio-self",
+          "recipe": "rev7",
+          "requiredRecipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "windowId": null,
+          "sessionStartMs": 96000,
+          "sessionEndMs": 102000,
+          "byMs": 102000
+        }
+      ],
+      "restrictions": [
+        "须在 audio-self@rev7/f1 于 102000ms 前 取得与现装部件一致的通过证据",
+        "条件单 REL-0005 可随时撤回；撤回后车辆退回 线边待返工区",
+        "在条件关闭前禁止办理不可逆工序：cockpit-seal、ship（系统硬门拦截）"
+      ],
+      "horizonMs": 200000,
+      "verificationCheck": {
+        "missingTests": [
+          "audio-self"
+        ],
+        "nextIrreversible": "cockpit-seal",
+        "forbiddenOperations": [
+          "cockpit-seal",
+          "ship"
+        ]
+      },
+      "locationBefore": {
+        "label": "线边待返工区",
+        "sinceMs": 95000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "work-1"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0006",
+      "vehicleId": "car-30",
+      "operation": "audio-trim",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 100500,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0008",
+          "deliveryId": "demo-c30-audio",
+          "frameKey": "bay-a/f1#31",
+          "test": "audio-self",
+          "recipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 99000,
+            "endMs": 99600
+          },
+          "observedAtMs": 99000,
+          "receivedAtMs": 100000,
+          "parts": {
+            "audio": "audio-e"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": []
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "lineId": "main-line",
+        "stationId": "work-1",
+        "label": "音频修整工位（work-1）（条件流转，限制生效中）",
+        "operation": "audio-trim",
+        "conditionalReleaseId": "REL-0005",
+        "sinceMs": 96000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "work-1"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0007",
+      "vehicleId": "car-31",
+      "operation": "audio-trim",
+      "kind": "conditional",
+      "status": "revoked",
+      "grantedAtMs": 101500,
+      "operator": "quality/planner",
+      "basis": [],
+      "conditions": [
+        {
+          "test": "audio-self",
+          "recipe": "rev7",
+          "requiredRecipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "windowId": null,
+          "sessionStartMs": 101500,
+          "sessionEndMs": 107500,
+          "byMs": 107500
+        }
+      ],
+      "restrictions": [
+        "须在 audio-self@rev7/f1 于 107500ms 前 取得与现装部件一致的通过证据",
+        "条件单 REL-0007 可随时撤回；撤回后车辆退回 线边待返工区",
+        "在条件关闭前禁止办理不可逆工序：cockpit-seal、ship（系统硬门拦截）"
+      ],
+      "horizonMs": 200000,
+      "verificationCheck": {
+        "missingTests": [
+          "audio-self"
+        ],
+        "nextIrreversible": "cockpit-seal",
+        "forbiddenOperations": [
+          "cockpit-seal",
+          "ship"
+        ]
+      },
+      "locationBefore": {
+        "label": "线边待返工区",
+        "sinceMs": 101000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "work-1"
+      },
+      "note": "",
+      "revokedAtMs": 102000,
+      "revokeReason": "排产调整：car-31 转 A 工位即时补测，撤销条件流转"
+    },
+    {
+      "id": "REL-0008",
+      "vehicleId": "car-20",
+      "operation": "cockpit-seal",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 125000,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0009",
+          "deliveryId": "demo-c20-dl",
+          "frameKey": "bay-b/f6#203",
+          "test": "display-link",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 122000,
+            "endMs": 122900
+          },
+          "observedAtMs": 122000,
+          "receivedAtMs": 123000,
+          "parts": {
+            "display": "display-a",
+            "loom": "loom-new"
+          },
+          "mountGeneration": "g2",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        },
+        {
+          "resultId": "TST-0010",
+          "deliveryId": "demo-c20-bus",
+          "frameKey": "bay-b/f6#204",
+          "test": "bus-pair",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 123200,
+            "endMs": 124600
+          },
+          "observedAtMs": 123200,
+          "receivedAtMs": 124700,
+          "parts": {
+            "audio": "audio-b",
+            "display": "display-a",
+            "loom": "loom-new"
+          },
+          "mountGeneration": "g2",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "lineId": "main-line",
+        "stationId": "work-1",
+        "label": "音频修整工位（work-1）",
+        "operation": "audio-trim",
+        "sinceMs": 82500
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "seal-station"
+      },
+      "note": ""
+    },
+    {
+      "id": "REL-0009",
+      "vehicleId": "car-20",
+      "operation": "ship",
+      "kind": "normal",
+      "status": "active",
+      "grantedAtMs": 126000,
+      "operator": "质量员",
+      "basis": [
+        {
+          "resultId": "TST-0009",
+          "deliveryId": "demo-c20-dl",
+          "frameKey": "bay-b/f6#203",
+          "test": "display-link",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 122000,
+            "endMs": 122900
+          },
+          "observedAtMs": 122000,
+          "receivedAtMs": 123000,
+          "parts": {
+            "display": "display-a",
+            "loom": "loom-new"
+          },
+          "mountGeneration": "g2",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        },
+        {
+          "resultId": "TST-0001",
+          "deliveryId": "d01",
+          "frameKey": "bay-a/f1#11",
+          "test": "audio-self",
+          "recipe": "rev7",
+          "bay": "bay-a",
+          "fixture": "f1",
+          "fixtureGeneration": "F1",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 30000,
+            "endMs": 30000
+          },
+          "observedAtMs": 30000,
+          "receivedAtMs": 31000,
+          "parts": {
+            "audio": "audio-b"
+          },
+          "mountGeneration": "g1",
+          "verdict": "current-pass",
+          "reasons": []
+        },
+        {
+          "resultId": "TST-0010",
+          "deliveryId": "demo-c20-bus",
+          "frameKey": "bay-b/f6#204",
+          "test": "bus-pair",
+          "recipe": "rev8",
+          "bay": "bay-b",
+          "fixture": "clamp-6",
+          "fixtureGeneration": "G2",
+          "outcome": "pass",
+          "observedRange": {
+            "startMs": 123200,
+            "endMs": 124600
+          },
+          "observedAtMs": 123200,
+          "receivedAtMs": 124700,
+          "parts": {
+            "audio": "audio-b",
+            "display": "display-a",
+            "loom": "loom-new"
+          },
+          "mountGeneration": "g2",
+          "verdict": "current-pass",
+          "reasons": [
+            {
+              "code": "application-tenure",
+              "message": "配方应用任期 71000ms 起覆盖观测区间",
+              "appliedAtMs": 71000,
+              "severity": "info"
+            }
+          ]
+        }
+      ],
+      "conditions": [],
+      "restrictions": [],
+      "locationBefore": {
+        "lineId": "main-line",
+        "stationId": "seal-station",
+        "label": "座舱密封工位（不可逆）",
+        "operation": "cockpit-seal",
+        "sinceMs": 125000
+      },
+      "placement": {
+        "line": "main-line",
+        "station": "ship-gate"
+      },
+      "note": ""
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-0001",
+      "vehicleId": "car-23",
+      "windowId": "FW-01",
+      "bay": "bay-b",
+      "profile": "rev8",
+      "tests": [
+        "display-link",
+        "bus-pair"
+      ],
+      "startMs": 84000,
+      "endMs": 98000,
+      "durationMs": 14000,
+      "status": "booked",
+      "bookedAtMs": 84100,
+      "operator": "排产员",
+      "decisionId": null
+    },
+    {
+      "id": "BK-0002",
+      "vehicleId": "car-20",
+      "windowId": "FW-02",
+      "bay": "bay-b",
+      "profile": "rev8",
+      "tests": [
+        "display-link",
+        "bus-pair"
+      ],
+      "startMs": 121000,
+      "endMs": 135000,
+      "durationMs": 14000,
+      "status": "booked",
+      "bookedAtMs": 118000,
+      "operator": "排产员",
+      "decisionId": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-0001",
+      "vehicleId": "car-23",
+      "disposition": "book",
+      "windowId": "FW-01",
+      "bookingId": null,
+      "rationale": "car-23 的不可逆工序 cockpit-seal 最晚 119000ms；FW-02 最早会话 120000 开始、134000 结束必然误期。FW-01 是唯一保期限的兼容窗口，优先 car-23。",
+      "operator": "排产员",
+      "atMs": 84100
+    },
+    {
+      "id": "DEC-0002",
+      "vehicleId": "car-20",
+      "disposition": "wait-line-side",
+      "windowId": "FW-02",
+      "bookingId": null,
+      "rationale": "car-20 的 audio-trim 已凭 audio-b 旧证据放行；loom 相关复验无更近硬期限，留线边等待 FW-02 [120000,150000)，期间不越过 cockpit-seal/ship。",
+      "operator": "排产员",
+      "atMs": 84200
+    }
+  ],
+  "meta": {
+    "createdAtReal": "2026-12-04T05:49:55.874Z",
+    "importedDeliveries": 7,
+    "duplicateDeliveries": 1
+  }
+}

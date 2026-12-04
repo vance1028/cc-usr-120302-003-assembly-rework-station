@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>车载电子返工 · 复验与放行工作台</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🚗</span>
+    <div>
+      <h1>车载电子返工 · 工站复验与生产放行</h1>
+      <p>实际装车代次 → 工站证据（配方/夹具/观测区间/装车身份）→ 复验范围 → 证据驱动放行 → 夹具窗口排产</p>
+    </div>
+  </div>
+  <div class="clockbox">
+    <div id="clock">场景时钟 —</div>
+    <button class="btn ghost" id="refreshBtn" title="重新拉取">刷新</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="scan" class="tab active">① 扫码查车（返工员）</button>
+  <button data-tab="station" class="tab">② 工位报送（设备）</button>
+  <button data-tab="quality" class="tab">③ 复验与放行（质量）</button>
+  <button data-tab="plan" class="tab">④ 夹具排产（排产）</button>
+  <button data-tab="ledger" class="tab">⑤ 台账</button>
+</nav>
+
+<main>
+<!-- ============ 扫码查车 ============ -->
+<section class="panel active" id="tab-scan">
+  <div class="card scanbar">
+    <label>扫码 / 输入车号
+      <input id="scanInput" placeholder="例如 CAR-20、QR:CAR-20、car-20" autocomplete="off">
+    </label>
+    <button class="btn primary" id="scanBtn">扫码查询</button>
+    <div class="chips" id="scanChips"></div>
+  </div>
+  <div id="scanResult"><div class="hint">扫描返工车上的条码（或点选下方车辆）。这里会一屏给出：实际装车代次与部件序列、每个未关复验的关联范围、当班可排线条。</div></div>
+</section>
+
+<!-- ============ 工位报送 ============ -->
+<section class="panel" id="tab-station">
+  <div class="grid2">
+    <div class="card">
+      <h2>报送装拆（换线束 / 换电子单元 / 拆下）</h2>
+      <form class="form" id="mountForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required placeholder="car-20"></label>
+          <label>位置 slot<input name="slot" required placeholder="loom / audio / display"></label>
+          <label>重装代次（可空，自动递增）<input name="generation" placeholder="g2"></label>
+        </div>
+        <div class="row">
+          <label>原部件 from<input name="from" placeholder="loom-old"></label>
+          <label>新部件 to<input name="to" placeholder="loom-new（拆下则留空并勾选）"></label>
+          <label class="check"><input type="checkbox" name="remove"> 本次为拆下（to 为空）</label>
+        </div>
+        <div class="row">
+          <label>观测/处理时刻 ms（可空=当前时钟）<input name="atMs" type="number" placeholder="47000"></label>
+          <label>来源 source<input name="source" placeholder="line / bay-a"></label>
+          <label>设备 boot<input name="boot" placeholder="work-1"></label>
+          <label>帧 seq<input name="seq" type="number" placeholder="1"></label>
+        </div>
+        <button class="btn primary" type="submit">报送装拆</button>
+        <span class="form-msg" id="mountMsg"></span>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>报送测试结果（带配方/夹具/观测区间/装车身份）</h2>
+      <form class="form" id="testForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required></label>
+          <label>测试<input name="test" required placeholder="display-link / audio-self / bus-pair"></label>
+          <label>配方 recipe<input name="recipe" required placeholder="rev8"></label>
+          <label>结果<select name="result"><option value="pass">pass</option><option value="fail">fail</option></select></label>
+        </div>
+        <div class="row">
+          <label>覆盖部件身份 parts（JSON，测试当时快照）<textarea name="parts" rows="2" required>{"display":"display-a","loom":"loom-new"}</textarea></label>
+        </div>
+        <div class="row">
+          <label>当时装车代次<input name="mountGeneration" placeholder="g2"></label>
+          <label>工位 bay<input name="bay" placeholder="bay-b"></label>
+          <label>夹具 fixture<input name="fixture" placeholder="clamp-6"></label>
+          <label>夹具代次<input name="fixtureGeneration" placeholder="G2"></label>
+        </div>
+        <div class="row">
+          <label>观测时刻 observedAtMs<input name="observedAtMs" type="number" placeholder="122000"></label>
+          <label>观测区间 range 起,止（左闭右开，止可空）<input name="range" placeholder="122000,122900"></label>
+          <label>处理时刻 atMs<input name="atMs" type="number"></label>
+        </div>
+        <div class="row">
+          <label>source<input name="source" placeholder="bay-b"></label>
+          <label>boot<input name="boot" placeholder="f6"></label>
+          <label>seq<input name="seq" type="number" placeholder="1"></label>
+        </div>
+        <button class="btn primary" type="submit">上传测试回执</button>
+        <span class="form-msg" id="testMsg"></span>
+      </form>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>配方签发（质量/计划）</h2>
+      <form class="form" id="issueForm">
+        <div class="row">
+          <label>工位 bay<input name="bay" required placeholder="bay-b"></label>
+          <label>配方 recipe<input name="recipe" required placeholder="rev8"></label>
+          <label>时刻 ms<input name="atMs" type="number"></label>
+        </div>
+        <button class="btn" type="submit">记录配方签发</button>
+        <span class="form-msg" id="issueMsg"></span>
+      </form>
+    </div>
+    <div class="card">
+      <h2>配方实际应用到夹具（设备回报；与签发可有时间差）</h2>
+      <form class="form" id="applyForm">
+        <div class="row">
+          <label>配方 recipe<input name="recipe" required placeholder="rev8"></label>
+          <label>夹具 fixture<input name="fixture" required placeholder="clamp-6"></label>
+          <label>工位 bay（可由夹具登记反查）<input name="bay" placeholder="bay-b"></label>
+          <label>夹具代次<input name="fixtureGeneration" placeholder="G2"></label>
+          <label>时刻 ms<input name="atMs" type="number"></label>
+        </div>
+        <button class="btn" type="submit">记录配方应用</button>
+        <span class="form-msg" id="applyMsg"></span>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 质量 ============ -->
+<section class="panel" id="tab-quality">
+  <div class="grid2">
+    <div class="card">
+      <h2>发起新的复验（质量）</h2>
+      <form class="form" id="rvForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required></label>
+          <label>测试（逗号分隔）<input name="tests" required placeholder="display-link,bus-pair"></label>
+        </div>
+        <div class="row">
+          <label>要求配方（可空=不限）<input name="requiredRecipe" placeholder="rev8"></label>
+          <label>要求工位<input name="requiredBay" placeholder="bay-b"></label>
+          <label>要求夹具<input name="requiredFixture" placeholder="clamp-6"></label>
+          <label>夹具代次<input name="requiredFixtureGeneration" placeholder="G2"></label>
+        </div>
+        <label>关联覆盖位置（逗号分隔，可空=按配方范围）<input name="scopeSlots" placeholder="display,loom,audio"></label>
+        <label>原因<textarea name="reason" rows="2" placeholder="更换共用线束后按 rev8 公开验收范围重开复验"></textarea></label>
+        <div class="row">
+          <label>时刻 ms<input name="atMs" type="number"></label>
+        </div>
+        <button class="btn primary" type="submit">发起复验单</button>
+        <span class="form-msg" id="rvMsg"></span>
+      </form>
+      <h3>复验项台账</h3>
+      <div id="rvList" class="tablewrap"></div>
+    </div>
+
+    <div class="card">
+      <h2>办理工序放行（依据实时证据派生，非静态清单）</h2>
+      <form class="form" id="evalForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required></label>
+          <label>工序<select name="operation" id="operationSelect"></select></label>
+          <label>时刻 ms<input name="atMs" type="number"></label>
+        </div>
+        <button class="btn" type="submit">评估放行条件</button>
+        <span class="form-msg" id="evalMsg"></span>
+      </form>
+      <div id="evalResult"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn primary" id="grantNormalBtn">办理正常放行</button>
+        <button class="btn warn" id="grantCondBtn">准予可撤回条件流转</button>
+      </div>
+      <h3>放行单（含放行依据；条件单可撤回）</h3>
+      <div id="releaseList" class="tablewrap"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 排产 ============ -->
+<section class="panel" id="tab-plan">
+  <div class="card">
+    <h2>两辆返工车争用唯一兼容夹具窗口</h2>
+    <form class="form inline" id="contendForm">
+      <label>车辆 A<input name="a" value="car-20" list="vehicleList"></label>
+      <label>车辆 B<input name="b" value="car-23" list="vehicleList"></label>
+      <label>分析时刻 ms<input name="atMs" type="number"></label>
+      <button class="btn primary" type="submit">分析等待 vs 带限制流转</button>
+    </form>
+    <div id="contendResult" class="contend"></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h2>夹具窗口与预订</h2>
+      <div id="windowList" class="tablewrap"></div>
+      <form class="form" id="bookForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required></label>
+          <label>窗口<select name="windowId" id="windowSelect"></select></label>
+          <label>开始 ms（可空）<input name="startMs" type="number"></label>
+          <label>测试（逗号分隔，可空=未关复验）<input name="tests" placeholder="display-link,bus-pair"></label>
+        </div>
+        <button class="btn primary" type="submit">预订窗口</button>
+        <span class="form-msg" id="bookMsg"></span>
+      </form>
+      <h3>预订记录</h3>
+      <div id="bookingList" class="tablewrap"></div>
+    </div>
+    <div class="card">
+      <h2>记录排产决策（留线边等待 / 带明确限制流转）</h2>
+      <form class="form" id="decideForm">
+        <div class="row">
+          <label>车辆<input name="vehicle" list="vehicleList" required></label>
+          <label>处置<select name="disposition">
+            <option value="wait-line-side">留在线边等待后续窗口</option>
+            <option value="conditional-flow">带明确限制条件流转</option>
+            <option value="book">已预订窗口</option>
+            <option value="other">其他</option>
+          </select></label>
+          <label>窗口<input name="windowId" placeholder="FW-02"></label>
+          <label>预订号<input name="bookingId" placeholder="BK-000x"></label>
+        </div>
+        <label>理由（必须写清代价与限制）<textarea name="rationale" rows="3" required></textarea></label>
+        <div class="row"><label>时刻 ms<input name="atMs" type="number"></label></div>
+        <button class="btn primary" type="submit">记录决策</button>
+        <span class="form-msg" id="decideMsg"></span>
+      </form>
+      <h3>决策记录</h3>
+      <div id="decisionList" class="tablewrap"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 台账 ============ -->
+<section class="panel" id="tab-ledger">
+  <div class="card">
+    <h2>工坊总览</h2>
+    <div id="summaryBox" class="summary-grid"></div>
+  </div>
+  <div class="card">
+    <h2>审计 / 领域事件台账（含复传去重与迟到回执判定）</h2>
+    <div id="ledgerBox" class="tablewrap"></div>
+  </div>
+</section>
+</main>
+
+<datalist id="vehicleList"></datalist>
+<div id="toast" class="toast"></div>
+<script src="/app.js" defer></script>
+</body>
+</html>

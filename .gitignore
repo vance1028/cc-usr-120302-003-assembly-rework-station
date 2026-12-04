@@ -10,3 +10,9 @@ coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+*.py[cod]
+.DS_Store
+
+# 本地运行台账（CLI/服务/演示生成；演示可用 WORKSHOP_DATA 指向临时目录）
+data/
+*.tmp-*

@@ -1,6 +1,6 @@
 {
   "name": "assembly-rework-station",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,6 +8,11 @@
   },
   "scripts": {
     "check": "node tools/inspect-capture.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node src/server.mjs",
+    "cli": "node bin/workshop.mjs",
+    "seed": "node bin/workshop.mjs seed",
+    "reset": "node bin/workshop.mjs reset",
+    "demo": "node tools/demo.mjs"
   }
 }

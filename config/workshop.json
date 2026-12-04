@@ -1,0 +1,114 @@
+{
+  "shift": {
+    "id": "shift-day",
+    "label": "白班（场景时钟 0–200000ms）",
+    "windowMs": [0, 200000]
+  },
+  "scanCodes": {
+    "QR:CAR-20": "car-20",
+    "QR:CAR-23": "car-23",
+    "QR:CAR-30": "car-30",
+    "CAR20": "car-20",
+    "CAR23": "car-23",
+    "CAR30": "car-30",
+    "VEH:car-20": "car-20",
+    "VEH:car-23": "car-23",
+    "QR:BAY-A": "station:bay-a",
+    "QR:BAY-B": "station:bay-b",
+    "STATION:BAY-A": "station:bay-a",
+    "STATION:BAY-B": "station:bay-b"
+  },
+  "fixtures": [
+    {
+      "id": "f1",
+      "bay": "bay-a",
+      "generation": "F1",
+      "name": "A返工工位测试架 f1",
+      "compatibleRecipes": ["rev7"],
+      "retiredAtMs": null
+    },
+    {
+      "id": "clamp-6",
+      "bay": "bay-b",
+      "generation": "G2",
+      "name": "B返工工位唯一兼容夹具 clamp-6（二代）",
+      "compatibleRecipes": ["rev8"],
+      "retiredAtMs": null,
+      "history": [
+        { "generation": "G1", "validUntilMs": 70000, "note": "一代夹具体，场景 70000ms 起停用更换为 G2" }
+      ]
+    },
+    {
+      "id": "clamp-5",
+      "bay": "bay-b",
+      "generation": "G1",
+      "name": "旧夹具 clamp-5（一代，已退役）",
+      "compatibleRecipes": ["rev8"],
+      "retiredAtMs": 70000
+    }
+  ],
+  "lines": [
+    {
+      "id": "main-line",
+      "name": "总装主线",
+      "kind": "main",
+      "routeOrder": ["audio-trim", "cockpit-seal", "ship"],
+      "stations": [
+        { "id": "work-1", "name": "音频修整工位（work-1）", "operation": "audio-trim" },
+        { "id": "seal-station", "name": "座舱密封工位（不可逆）", "operation": "cockpit-seal", "irreversible": true },
+        { "id": "ship-gate", "name": "交车口（不可逆）", "operation": "ship", "irreversible": true }
+      ]
+    },
+    {
+      "id": "rework-bay-a",
+      "name": "车载电子返工工位 A（bay-a）",
+      "kind": "rework",
+      "bay": "bay-a",
+      "equipment": [
+        { "boot": "f1", "fixture": "f1" }
+      ],
+      "recipes": ["rev7"]
+    },
+    {
+      "id": "rework-bay-b",
+      "name": "车载电子返工工位 B（bay-b）",
+      "kind": "rework",
+      "bay": "bay-b",
+      "equipment": [
+        { "boot": "f6", "fixture": "clamp-6" }
+      ],
+      "recipes": ["rev8"]
+    }
+  ],
+  "operationPlacement": {
+    "audio-trim": { "line": "main-line", "station": "work-1" },
+    "cockpit-seal": { "line": "main-line", "station": "seal-station" },
+    "ship": { "line": "main-line", "station": "ship-gate" }
+  },
+  "reworkRules": [
+    {
+      "id": "RR-LOOM-REV8",
+      "triggerSlot": "loom",
+      "title": "更换共用线束后按 rev8 公开验收范围复验",
+      "invalidateTests": ["display-link", "bus-pair"],
+      "scopeSlots": ["display", "loom", "audio"],
+      "requiredRecipe": "rev8",
+      "requiredBay": "bay-b",
+      "requiredFixture": "clamp-6",
+      "requiredFixtureGeneration": "G2",
+      "note": "共用线束是 display-link 与 bus-pair 的覆盖位置；更换后旧 rev7 线束相关结果失效，须在 bay-b/clamp-6(G2) 按 rev8 重开复验。audio-self 仅覆盖 audio 位置，音频件未换时旧证据仍可证明当前装车。"
+    }
+  ],
+  "sessionDurationMs": {
+    "audio-self": 6000,
+    "display-link": 7000,
+    "bus-pair": 7000
+  },
+  "defaultSessionMs": 6000,
+  "operators": {
+    "station": "工位设备",
+    "quality": "质量员",
+    "planner": "排产员",
+    "rework": "返工员"
+  }
+}
